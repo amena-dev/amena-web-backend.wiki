@@ -26,14 +26,19 @@ Status: `204`
 ```
 
 ### Processing Flow
-1. $GOOGLE_ACCOUNT_ID_TOKENの検証
-    - Failed: Status `401`
-1. processing_image tableを参照し当該アカウントの依頼数が制限を超えていないか検証
-    - Failed: Status `429`
-1. 画像データ形式の検証
-    - Failed: Status `400`
-1. processing_image tableへ新規レコードをinsert
-    - [[DB設計]]
-1. S3のinput image bucketへ画像を保存
+1. Verification of $GOOGLE_ACCOUNT_ID_TOKEN
+    - Failed: Status 401
+
+1. Verify that the number of requests for the account in question does not exceed the limit by referring to the processing_image table
+    - Failed: Status 429
+
+1. Verify the image data format
+    - Failed: Status 400
+
+1. Inserting a new record into the processing_image table
+    - [[DB Design]]
+
+1. Save the image to the input image bucket in S3
     - Path: Bucket://{{google-account-id}}/{{processing_image table id}}/input.jpg
-1. 正常系レスポンスを返す
+
+1. Return a success response
