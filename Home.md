@@ -8,7 +8,7 @@ Welcome to the amena-web-backend wiki!
 |[[DELETE /api/3dphoto]]|Cancel 3D photo generation request| 
 |[[GET /api/3dphoto/result]]|Get the 3D photo result|
 
-# Table Design
+# DB Design
 |Table|Description|
 |---|---|
 |[[processing_image TBL]]|Information about the image being processed|
