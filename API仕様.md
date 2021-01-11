@@ -1,4 +1,6 @@
-`POST` `api/analysis` [[解析作成API]]  
-`GET` `api/analysis` [[解析取得API]]  
-`DELETE` `api/analysis` [[解析削除API]]  
-`GET` `api/analysis/result` [[解析結果取得API]]  
+|Method|Path|Details|
+|---|---|---|
+|`POST`|`api/3dphoto`|[[3DPhoto生成依頼]]|
+|`GET`|`api/3dphoto`|[[3DPhoto生成依頼取得]]|
+|`DELETE`|`api/3dphoto`|[[3DPhoto生成キャンセル]]| 
+|`GET`|`api/3dphoto/result`|[[3DPhoto結果取得]]|
