@@ -28,16 +28,16 @@ Status: `204`
 
 ### Processing Flow
 1. Verification of $GOOGLE_ACCOUNT_ID_TOKEN
-    - Failed: Status 401
+    - Failed: Status `401`
 
 1. Verify that the number of requests for the account in question does not exceed the limit by referring to the processing_image table
-    - Failed: Status 429
+    - Failed: Status `429`
 
 1. Verify the number of analyses in progress for the entire system
-    - Failed: Status 429
+    - Failed: Status `429`
 
 1. Verify the image data format
-    - Failed: Status 400
+    - Failed: Status `400`
 
 1. Inserting a new record into the processing_image table
     - [DB Design](https://github.com/amena-dev/amena-web-backend/wiki#db-design)
