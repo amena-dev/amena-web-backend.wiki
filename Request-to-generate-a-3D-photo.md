@@ -45,4 +45,7 @@ Status: `204`
 1. Save the image to the input image bucket in S3
     - Path: Bucket://{{google-account-id}}/{{processing_image table id}}/input.jpg
 
+1. Add processing request to MQ
+    - [[MQ Design]]
+
 1. Return a success response
