@@ -32,7 +32,7 @@ Status: `204`
 
 1. Delete the target image from the input image bucket in S3
     - Path: Bucket://{{google-account-id}}/{{processing_image table id}}/input.jpg
-    - [[Path design for S3 bucket]]
+    - [Path design for S3 bucket](https://github.com/amena-dev/amena-web-backend/wiki#path-design-for-s3-bucket)
     - If not found, continue
 
 1. Return a success response
