@@ -18,5 +18,6 @@ Welcome to the amena-web-backend wiki!
 |---|---|---|
 |amena-input-bucket|/{google-account-id}/{processing-id}/input.jpg|Image waiting to be processed|
 |amena-output-bucket|/{google-account-id}/{processing-id}/output.jpg|Processed image|
+※processing-id: id of processing_image table
 
 # MQ Design
