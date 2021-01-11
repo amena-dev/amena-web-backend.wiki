@@ -19,6 +19,6 @@ Welcome to the amena-web-backend wiki!
 |amena-input-bucket|/{account-id}/{processing-id}/input.jpg|Image waiting to be processed|
 |amena-output-bucket|/{account-id}/{processing-id}/output.jpg|Processed image|
 
-※ processing-id: id of processing_image table.
+※ processing-id: id of processing_image table's row.
 
 # MQ Design
