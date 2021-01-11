@@ -36,7 +36,7 @@ Body:
     - Failed: Status 401
 
 1. Search processing_image table by google account id token
-    - [[DB Design]]
+    - [DB Design](https://github.com/amena-dev/amena-web-backend/wiki#db-design)
 
 1. Create an s3 signed URL for the target input images
     - [Path design for S3 bucket](https://github.com/amena-dev/amena-web-backend/wiki#path-design-for-s3-bucket)
