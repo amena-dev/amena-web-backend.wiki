@@ -40,7 +40,7 @@ Status: `204`
     - Failed: Status 400
 
 1. Inserting a new record into the processing_image table
-    - [[DB Design]]
+    - [DB Design](https://github.com/amena-dev/amena-web-backend/wiki#db-design)
 
 1. Save the image to the input image bucket in S3
     - [Path design for S3 bucket](https://github.com/amena-dev/amena-web-backend/wiki#path-design-for-s3-bucket)
