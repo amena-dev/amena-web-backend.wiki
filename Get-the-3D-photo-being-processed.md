@@ -41,4 +41,4 @@ Body:
 1. Create an s3 signed URL for the target input images
     - Path: Bucket://{{google-account-id}}/{{processing_image table id}}/input.jpg
 
-1. Return a processing image with success response
+1. Return a processing images with success response
