@@ -33,6 +33,9 @@ Status: `204`
 1. Verify that the number of requests for the account in question does not exceed the limit by referring to the processing_image table
     - Failed: Status 429
 
+1. Verify the number of analyses in progress for the entire system
+    - Failed: Status 429
+
 1. Verify the image data format
     - Failed: Status 400
 
