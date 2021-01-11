@@ -33,7 +33,7 @@ Body:
 
 ### Processing Flow
 1. Verification of $GOOGLE_ACCOUNT_ID_TOKEN
-    - Failed: Status 401
+    - Failed: Status `401`
 
 1. Search processing_image table by google account id token
     - [DB Design](https://github.com/amena-dev/amena-web-backend/wiki#db-design)
