@@ -7,3 +7,17 @@ Welcome to the amena-web-backend wiki!
 |`GET`|`api/3dphoto`|[[Get the 3D photo being processed]]|
 |`DELETE`|`api/3dphoto`|[[Cancel 3D photo generation request]]| 
 |`GET`|`api/3dphoto/result`|[[Get the 3D photo result]]|
+
+# DB Design
+|Table|Description|
+|---|---|
+|[[processing_image]]|Information about the image being processed|
+
+# Path design for S3 bucket
+|Bucket|Path|Description|
+|---|---|---|
+|amena-input-bucket|/{{google-account-id}}/{{processing id}}/input.jpg|Image waiting to be processed|
+|amena-output-bucket|/{{google-account-id}}/{{processing id}}/output.jpg|Processed image|
+
+# MQ Design
+
