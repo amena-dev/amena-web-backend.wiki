@@ -1,0 +1,45 @@
+# `GET` `api/3dphoto`
+### Get the 3D photo being processed
+
+### Request
+
+#### Header
+```
+Authorization: Bearer $GOOGLE_ACCOUNT_ID_TOKEN
+```
+
+#### Body
+```
+{
+  "image-base64": "string (Base64 image)"
+}
+```
+
+### Response
+#### Success
+Status: `204`
+
+#### Failed
+```
+{
+  "message": "string"
+}
+```
+
+### Processing Flow
+1. Verification of $GOOGLE_ACCOUNT_ID_TOKEN
+    - Failed: Status 401
+
+1. Verify that the number of requests for the account in question does not exceed the limit by referring to the processing_image table
+    - Failed: Status 429
+
+1. Verify the image data format
+    - Failed: Status 400
+
+1. Inserting a new record into the processing_image table
+    - [[DB Design]]
+
+1. Save the image to the input image bucket in S3
+    - Path: Bucket://{{google-account-id}}/{{processing_image table id}}/input.jpg
+
+1. Return a success response
