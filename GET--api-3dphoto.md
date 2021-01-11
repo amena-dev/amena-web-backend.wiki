@@ -37,7 +37,6 @@ Body:
     - Failed: Status 401
 
 1. Create an s3 signed URL for the target output images
-    - Path: Bucket://{{google-account-id}}/*/output.jpg
-    - [[Path design for S3 bucket]]
+    - [Path design for S3 bucket](https://github.com/amena-dev/amena-web-backend/wiki#path-design-for-s3-bucket)
 
 1. Return the output images with the success response.
