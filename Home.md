@@ -16,7 +16,7 @@ Welcome to the amena-web-backend wiki!
 # Path design for S3 bucket
 |Bucket|Path|Description|
 |---|---|---|
-|amena-input-bucket|/google-account-id/processing-id/input.jpg|Image waiting to be processed|
-|amena-output-bucket|/google-account-id/processing-id/output.jpg|Processed image|
+|amena-input-bucket|/$google-account-id/$processing-id/input.jpg|Image waiting to be processed|
+|amena-output-bucket|/$google-account-id/$processing-id/output.jpg|Processed image|
 
 # MQ Design
