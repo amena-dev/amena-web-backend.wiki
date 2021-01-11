@@ -28,7 +28,7 @@ Status: `204`
 
 ### Processing Flow
 1. Verification of $GOOGLE_ACCOUNT_ID_TOKEN
-    - Failed: Status 401
+    - Failed: Status `401`
 
 1. Delete the target image from the input image bucket in S3
     - [Path design for S3 bucket](https://github.com/amena-dev/amena-web-backend/wiki#path-design-for-s3-bucket)
