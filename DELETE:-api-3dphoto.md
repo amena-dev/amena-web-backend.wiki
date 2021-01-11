@@ -1,4 +1,4 @@
-# `GET` `api/3dphoto`
+# `GET` `/api/3dphoto`
 ## Get the 3D photo being processed
 
 ### Request
