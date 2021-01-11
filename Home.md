@@ -21,5 +21,11 @@ Welcome to the amena-web-backend wiki!
 
 ※ processing-id: id of processing_image table's row.
 
-# MQ Design
-j
+# Message design of MQ
+```
+{
+  "id": int
+  "account-id": "string"
+  "type": "string(ex. 3dphoto)"
+}
+```
