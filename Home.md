@@ -11,13 +11,12 @@ Welcome to the amena-web-backend wiki!
 # DB Design
 |Table|Description|
 |---|---|
-|[[processing_image]]|Information about the image being processed|
+|[[Tprocessing_image TBL]]|Information about the image being processed|
 
 # Path design for S3 bucket
 |Bucket|Path|Description|
 |---|---|---|
-|amena-input-bucket|/{{google-account-id}}/{{processing id}}/input.jpg|Image waiting to be processed|
-|amena-output-bucket|/{{google-account-id}}/{{processing id}}/output.jpg|Processed image|
+|amena-input-bucket|/google-account-id/processing-id/input.jpg|Image waiting to be processed|
+|amena-output-bucket|/google-account-id/processing-id/output.jpg|Processed image|
 
 # MQ Design
-
