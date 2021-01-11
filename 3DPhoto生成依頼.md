@@ -36,3 +36,4 @@ Status: `204`
     - [[DB設計]]
 1. S3のinput image bucketへ画像を保存
     - Path: Bucket://{{google-account-id}}/{{processing_image table id}}/input.jpg
+1. 正常系レスポンスを返す
