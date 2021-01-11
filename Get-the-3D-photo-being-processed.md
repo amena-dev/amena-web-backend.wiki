@@ -1,5 +1,5 @@
 # `GET` `api/3dphoto`
-### Get the 3D photo being processed
+## Get the 3D photo being processed
 
 ### Request
 
