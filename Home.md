@@ -11,7 +11,7 @@ Welcome to the amena-web-backend wiki!
 # DB Design
 |Table|Description|
 |---|---|
-|[[Tprocessing_image TBL]]|Information about the image being processed|
+|[[processing_image TBL]]|Information about the image being processed|
 
 # Path design for S3 bucket
 |Bucket|Path|Description|
