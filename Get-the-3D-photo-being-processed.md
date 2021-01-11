@@ -10,7 +10,7 @@ Authorization: Bearer $GOOGLE_ACCOUNT_ID_TOKEN
 
 ### Response
 #### Success
-Status: `200`
+Status: `200`  
 Body:
 ```
 {
