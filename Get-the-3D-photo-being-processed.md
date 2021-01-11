@@ -8,16 +8,21 @@
 Authorization: Bearer $GOOGLE_ACCOUNT_ID_TOKEN
 ```
 
-#### Body
-```
-{
-  "image-base64": "string (Base64 image)"
-}
-```
-
 ### Response
 #### Success
-Status: `204`
+Status: `200`
+Body:
+```
+{
+  "results": [
+    {
+      "url": "string(s3 signed URL)",
+      "requested_at": int(epoch time)
+    },
+    ...
+  ]
+}
+```
 
 #### Failed
 ```
@@ -30,16 +35,10 @@ Status: `204`
 1. Verification of $GOOGLE_ACCOUNT_ID_TOKEN
     - Failed: Status 401
 
-1. Verify that the number of requests for the account in question does not exceed the limit by referring to the processing_image table
-    - Failed: Status 429
-
-1. Verify the image data format
-    - Failed: Status 400
-
-1. Inserting a new record into the processing_image table
+1. Search processing_image table by google account id token
     - [[DB Design]]
 
-1. Save the image to the input image bucket in S3
+1. Create an s3 signed URL for the target input images
     - Path: Bucket://{{google-account-id}}/{{processing_image table id}}/input.jpg
 
 1. Return a success response
