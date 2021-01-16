@@ -1,4 +1,4 @@
-# `POST` `/api/3dphoto`
+# `POST` `/api/3dphoto/input`
 ## Request to generate a 3D photo
 
 ### Request
