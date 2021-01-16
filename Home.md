@@ -4,10 +4,10 @@ Welcome to the amena-web-backend wiki!
 |Method:Path|Details|
 |---|---|
 |POST /api/version|Get the web backend version.|
-|[[POST /api/3dphoto]]|Request to generate a 3D photo.|
-|[[GET /api/3dphoto]]|Get the 3D photo being processed.|
-|[[DELETE /api/3dphoto]]|Cancel 3D photo generation request.| 
-|[[GET /api/3dphoto/result]]|Get the 3D photo result.|
+|[[POST /api/3dphoto/input]]|Request to generate a 3D photo.|
+|[[GET /api/3dphoto/input]]|Get the 3D photo being processed.|
+|[[DELETE /api/3dphoto/input]]|Cancel 3D photo generation request.| 
+|[[GET /api/3dphoto/output]]|Get the 3D photo result.|
 
 # DB Design
 |Table|Description|
