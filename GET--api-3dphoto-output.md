@@ -1,4 +1,4 @@
-# `GET` `/api/3dphoto/result`
+# `GET` `/api/3dphoto/output`
 ## Get the 3D photo result
 
 ### Request
