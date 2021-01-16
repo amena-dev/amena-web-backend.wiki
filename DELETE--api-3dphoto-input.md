@@ -1,4 +1,4 @@
-# `DELETE` `/api/3dphoto`
+# `DELETE` `/api/3dphoto/input`
 ## Cancel 3D photo generation request
 
 ### Request
