@@ -18,7 +18,6 @@ Body:
     {
       "id": int
       "url": "string(s3 signed URL of output image)"
-      "expired_at": int(epoch time)
     },
     ...
   ]
