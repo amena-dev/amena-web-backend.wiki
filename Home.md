@@ -9,24 +9,18 @@ Welcome to the amena-web-backend wiki!
 |[[DELETE /api/3dphoto/input]]|Cancel 3D photo generation request.| 
 |[[GET /api/3dphoto/output]]|Get the 3D photo result.|
 
-# DB Design
-|Table|Description|
-|---|---|
-|[[processing_image table]]|Information about the image being processed.|
-
 # Path design for S3 bucket
 |Bucket|Path|Description|
 |---|---|---|
-|amena-input-bucket|/{account-id}/{processing-id}/input.jpg|Image waiting to be processed.|
-|amena-output-bucket|/{account-id}/{processing-id}/output.jpg|Processed image.|
+|amena-input-bucket|/{account_id}/{input_id}/input.jpg|Image waiting to be processed.|
+|amena-output-bucket|/{account_id}/{input_id}/output.jpg|Processed image.|
 
-※ processing-id: id of processing_image table's row.
+※ input-id: id of SQS's queue.
 
 # Message design of MQ
 ```
 {
-  "id": int
-  "account-id": "string"
+  "account_id": "string"
   "type": "string(ex. 3dphoto)"
 }
 ```
