@@ -16,7 +16,7 @@ Body:
 {
   "results": [
     {
-      "input_id": "string",
+      "id": "string",
       "url": "string(s3 signed URL of input image)",
       "requested_at": int(epoch time)
     },
