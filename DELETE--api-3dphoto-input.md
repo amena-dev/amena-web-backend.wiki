@@ -11,7 +11,7 @@ Authorization: Bearer $GOOGLE_ACCOUNT_ID_TOKEN
 #### Body
 ```
 {
-  "input_id": "string"
+  "id": "string"
 }
 ```
 
