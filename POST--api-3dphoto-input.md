@@ -11,7 +11,7 @@ Authorization: Bearer $GOOGLE_ACCOUNT_ID_TOKEN
 #### Body
 ```
 {
-  "image-base64": "string (Base64 image)"
+  "base64": "string (Base64 image)"
 }
 ```
 
