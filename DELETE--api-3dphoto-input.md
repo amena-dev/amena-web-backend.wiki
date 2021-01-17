@@ -8,11 +8,9 @@
 Authorization: Bearer $GOOGLE_ACCOUNT_ID_TOKEN
 ```
 
-#### Body
+#### Query
 ```
-{
-  "id": "string"
-}
+?id="string"
 ```
 
 ### Response
