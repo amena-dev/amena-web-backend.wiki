@@ -35,8 +35,8 @@ Body:
 1. Verification of $GOOGLE_ACCOUNT_ID_TOKEN
     - Failed: Status `401`
 
-1. Search processing_image table by google account id token
-    - [DB Design](https://github.com/amena-dev/amena-web-backend/wiki#db-design)
+1. Search s3 input bucket by google account id token
+    - [Path design for S3 bucket](https://github.com/amena-dev/amena-web-backend/wiki#path-design-for-s3-bucket)
 
 1. Create an s3 signed URL for the target input images
     - [Path design for S3 bucket](https://github.com/amena-dev/amena-web-backend/wiki#path-design-for-s3-bucket)
