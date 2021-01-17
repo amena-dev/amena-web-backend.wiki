@@ -11,7 +11,7 @@ Authorization: Bearer $GOOGLE_ACCOUNT_ID_TOKEN
 #### Body
 ```
 {
-  "image-base64": "string (Base64 image)"
+  "input_id": "string"
 }
 ```
 
@@ -32,6 +32,9 @@ Status: `204`
 
 1. Delete the target image from the input image bucket in S3.
     - [Path design for S3 bucket](https://github.com/amena-dev/amena-web-backend/wiki#path-design-for-s3-bucket)
+    - If not found, continue
+
+1. Delete the target queue from the SQS.
     - If not found, continue
 
 1. Return a success response.
