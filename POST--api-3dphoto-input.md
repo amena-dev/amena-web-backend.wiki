@@ -46,6 +46,6 @@ Status: `204`
     - [Path design for S3 bucket](https://github.com/amena-dev/amena-web-backend/wiki#path-design-for-s3-bucket)
 
 1. Add processing request to MQ.
-    - [[MQ Design]]
+    - [MQ Design](https://github.com/amena-dev/amena-web-backend/wiki#message-design-of-mq)
 
 1. Return a success response.j
